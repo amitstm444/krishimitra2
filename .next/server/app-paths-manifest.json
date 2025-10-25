@@ -1,0 +1,14 @@
+{
+  "/not-found": "app/not-found.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/market-prices/page": "app/market-prices/page.js",
+  "/disease-detection/page": "app/disease-detection/page.js",
+  "/government-schemes/page": "app/government-schemes/page.js",
+  "/farming-guidance/page": "app/farming-guidance/page.js",
+  "/page": "app/page.js",
+  "/crop-advisory/page": "app/crop-advisory/page.js",
+  "/weather/page": "app/weather/page.js",
+  "/pest-detector/page": "app/pest-detector/page.js",
+  "/assistant/page": "app/assistant/page.js",
+  "/schemes/page": "app/schemes/page.js"
+}
